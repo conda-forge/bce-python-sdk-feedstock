@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.79"
+  version: "0.9.84"
 
 package:
   name: bce-python-sdk
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bce-python-sdk/bce_python_sdk-${{ version }}.tar.gz
-  sha256: cd77476b43347ed28d0211d5ad557e524e1ec648bd093d57c6a6d3de075a7508
+  sha256: 891d8ba9306aeb6be984bca8e81a59dfc794d8584a0b954f6baf067c9c70e226
 
 build:
   number: 0
